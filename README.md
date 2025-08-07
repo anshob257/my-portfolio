@@ -35,7 +35,7 @@ Ensure that you have already installed:
 1. **Download this project:**  
 
    ```bash  
-   git clone 
+   git clone https://github.com/Anshoberoi5/my-portfolio.git
    ```  
 
 2. **Install all dependencies:**  
